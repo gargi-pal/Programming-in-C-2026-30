@@ -8,5 +8,10 @@ Academic Year: 2026-27 | Semester: I
 Batch: 2026-30 | Credits: 4
 
 Course Coordinator: Dr. Monali Gulhane 
-## About the repository : C source codes, practical programs, course materials and sample outputs. 
-## Topics : Fundamentals, operators, branching, loops, arrays, matrices, strings, functions, pointers and storage classes.
+## About the repository 
+
+C source codes, practical programs, course materials and sample outputs. 
+
+## Topics
+
+Fundamentals, operators, branching, loops, arrays, matrices, strings, functions, pointers and storage classes.
